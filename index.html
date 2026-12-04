@@ -34,6 +34,7 @@ body.showmin .mn{display:block}
 .hand.m{stroke:var(--min);stroke-width:7}
 [data-theme=mc] .hand{stroke-linecap:butt}
 .cap{fill:var(--edge)}
+[data-theme=draw] .cap{r:3;fill:#39354d}
 #em{font-size:18px;text-anchor:middle;dominant-baseline:central;pointer-events:none}
 #read{font-size:34px;margin:6px 0}
 #read small{font-size:18px}
@@ -83,17 +84,13 @@ body.showmin .mn{display:block}
       <g transform="translate(90 214)"><circle r="11" fill="#fff"/><path d="M-7-7Q-2 0-7 7M7-7Q2 0 7 7" fill="none" stroke="#d33" stroke-width="1.4"/></g>
     </g>
     <g id="dial"></g>
+    <g id="pic" aria-hidden="true">
+      <circle cx="150" cy="150" r="23" fill="#fffbef" stroke="#39354d" stroke-width="1.45"/>
+      <path d="m145 141 9-1 6 8-5 9-10-1-4-8z M135 132l6-3 7-1 2 5-8 5z M170 138l3 11-4 4-4-9z M160 170l-11 3-6-2 4-5 9-1z M128 148l4-3 3 7-3 9-3-3z" fill="#39354d"/>
+      <path d="m145 141-3-3m12 2-4-7m10 15 5-4m-10 13 1 8m-11-9 2 10m-6-18-6 4m-3 9 11 10m17-1 9-17" fill="none" stroke="#39354d" stroke-width="1.05" stroke-linecap="round" stroke-opacity=".75"/>
+    </g>
     <g id="hh"><line class="hand h" x1="150" y1="150" x2="150" y2="94"/><polygon class="arrow h" points="150,72 138,96 162,96"/></g>
     <g id="mh"><line class="hand m" x1="150" y1="150" x2="150" y2="46"/><polygon class="arrow m" points="150,36 142,48 158,48"/></g>
-    <g id="pic" aria-hidden="true">
-      <ellipse cx="150" cy="150" rx="26" ry="34" fill="#fffbec" fill-opacity=".82" stroke="#fff" stroke-width="3"/>
-      <path d="M128 158c9 10 34 7 45-11M129 157c-1-6 5-12 12-16" fill="none" stroke="#786da1" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="2 3"/>
-      <circle cx="156" cy="143" r="11" fill="#fffdf7" stroke="#3b3350" stroke-width="1.35"/>
-      <path d="m156 137 4.5 3.3-1.7 5.2h-5.6l-1.7-5.2z" fill="#3b3350"/>
-      <path d="m156 137 .5-4.8m4 8.1 5.5-1.2m-7.2 6.4 3.7 5m-9.3-5-3.6 5m1.9-10.2-5.5-1.2" fill="none" stroke="#3b3350" stroke-width="1.15" stroke-linecap="round"/>
-      <path d="M138 130v8m-4-4h8" fill="none" stroke="#e27855" stroke-width="1.65" stroke-linecap="round"/>
-      <circle cx="164" cy="166" r="2.3" fill="#e27855"/>
-    </g>
     <circle class="cap" cx="150" cy="150" r="9"/>
     <text id="em">⚽</text>
   </svg>
